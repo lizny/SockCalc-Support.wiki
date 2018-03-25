@@ -4,7 +4,7 @@
 
 Check out the [known bugs](https://github.com/lizny/SockCalc-Support/issues)!
 
-If you have a GitHub account, you can [submit a new issue](https://github.com/lizny/SockCalc-Support/issues/new)  directly, otherwise you can send me an [email](mailto://support@arachne.com/) and I'll add one for you as needed.
+If you have a GitHub account, you can [submit a new issue](https://github.com/lizny/SockCalc-Support/issues/new)  directly, otherwise you can send me an [email](mailto:support@arachne.com/) and I'll add one for you as needed.
 
 
 These are the bugs fixed in the [next update](https://github.com/lizny/SockCalc-Support/milestone/1?closed=1)
