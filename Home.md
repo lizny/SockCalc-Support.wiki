@@ -1,5 +1,5 @@
 [[Media/banner.png|Sockcalc Banner]]
-[[Media/sockcalc_17_1024_med_hr.png|ALT TEXT]]
+[[Media/banner.png|ALT TEXT]]
 
 Welcome to the SockCalc-Support wiki!
 
