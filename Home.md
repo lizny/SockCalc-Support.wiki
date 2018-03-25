@@ -6,7 +6,7 @@ Welcome to the SockCalc-Support wiki!
 
 Tell me about your [problems or feature requests](https://github.com/lizny/SockCalc-Support/issues)!
 
-Read the FAQ
+Read the [FAQ](https://github.com/lizny/SockCalc-Support/wiki/FAQ)
 
 Read the Manual
 
