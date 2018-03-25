@@ -8,8 +8,7 @@ Tell me about your [problems or feature requests](https://github.com/lizny/SockC
 
 Read the [FAQ](https://github.com/lizny/SockCalc-Support/wiki/FAQ)
 
-Read the Manual
+Read the [Manual)(https://github.com/lizny/SockCalc-Support/wiki/sockcalc_1.7.pdf)
 
 Send me [an email](mailto://support@arachne.com/)
-
 
