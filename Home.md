@@ -1,4 +1,4 @@
-[[images/SockCalc-Support/Media/sockcalc_17_1024_med_hr.png]
+[[Media/sockcalc_17_1024_med_hr.png|ALT TEXT]]
 
 Welcome to the SockCalc-Support wiki!
 
