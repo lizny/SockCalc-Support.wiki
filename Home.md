@@ -10,5 +10,5 @@ Read the [FAQ](https://github.com/lizny/SockCalc-Support/wiki/FAQ)
 
 Read the [Manual](https://github.com/lizny/SockCalc-Support/wiki/sockcalc_1.7.pdf)
 
-Send me an email (mailto://support@arachne.com/)
+Send me an [email](mailto://support@arachne.com/)
 
