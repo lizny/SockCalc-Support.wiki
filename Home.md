@@ -10,6 +10,6 @@ Read the [FAQ](https://github.com/lizny/SockCalc-Support/wiki/FAQ)
 
 Read the Manual
 
-Send me a message
+Send me [an email](mailto://support@arachne.com/)
 
 
