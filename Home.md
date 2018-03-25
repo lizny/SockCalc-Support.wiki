@@ -1,4 +1,4 @@
-[[Media/banner.png|ALT TEXT]]
+[[Media/banner.png|Sockcalc Banner]]
 
 Welcome to the SockCalc-Support wiki!
 
