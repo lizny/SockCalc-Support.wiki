@@ -3,5 +3,13 @@
 
 Welcome to the SockCalc-Support wiki!
 
-You can enter bug reports or feature requests in the [Issues section](https://github.com/lizny/SockCalc-Support/issues), see what else has been reported, and see what's coming.
+
+Tell me about your [problems or feature requests](https://github.com/lizny/SockCalc-Support/issues)!
+
+Read the FAQ
+
+Read the Manual
+
+Send me a message
+
 
