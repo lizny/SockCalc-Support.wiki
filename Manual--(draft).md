@@ -1,5 +1,7 @@
 SockCalc 1.7
  When the application is opened for the first time it creates a new blank sock file called 'My Sock' into which you can put your measurements and other information. Tap the 'Edit' button on the upper right to start.
+
+![](Media/manual_1.7/edit view.png)
 The first screen in the sock editor lets you change the name of the sock, describe the yarn and needles you intend to use, and attach a photo if you wish. If you don't select a photo you'll see the default sock shape outline.
 Also here is a button to change the knitting direction from top-down to toe-up, if you prefer.
 Tap the Gauge button on the upper right to move to the next editor screen.
